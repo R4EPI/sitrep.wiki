@@ -1,0 +1,75 @@
+This is a template that can be used to create an automated outbreak situation report.
+All of the R4EPI templates are written in R markdown.
+
+- It is organised by time, place and person. 
+- You can type normal text in white spaces and r-code in grey
+    spaces (denoted by three backticks and r) (see [Rmarkdown
+    introduction](https://rmarkdown.rstudio.com/articles_intro.html) and
+    [Markdown basics](https://rmarkdown.rstudio.com/authoring_basics.html))
+- Introductions and contents of sections are within square brackets "[...]" and
+    can be deleted as appropriate
+- Examples of inline code (to automate updating numbers, e.g. line 148), can
+    similarly be removed/updated
+- Code itself can be deleted, but as a word of caution: make sure you aren't
+    deleting bits where variables are created/manipulated, or at least update
+    them appropriately
+
+If you ever have difficulties understanding how a piece of code is working, an easy way to rapidly understand the code is to either run the individual chunk of code (run by pressing the triangle on the top right of each grey box of code) or each line of the chunk and check how the output appears.
+
+
+## Packages used in this template
+### Generic packages
+- **knitr** used to create the output document (pdf, doc, html)
+- **dplyr** used to clean and shape the data
+- **ggplot2** used to visualise your data using different plotting methods
+
+
+### More epidemiology-specific packages
+- **sitrep** includes a variety of useful field epidemiology functions
+- **incidence** used for creating epicurves
+- **ISOweek** used for creating epiweeks
+- **epitools** used for creating 2by2 tables
+
+
+### Mapping packages
+There are a number of mapping packages highlighted in this template that you could use
+- **ggspatial** used for selecting basemap tiles
+- **sf** used for manipulating spatial objects (e.g. polygons) easily
+
+
+## Overview of actions performed in the template
+1.  Import data and perform an initial cleaning step on variable names using RECON's **epitrix** package
+
+2.  Browse your data using functions such as **str** and **summary**
+
+3.  Initial preparation of data for analysis including creating:
+    + age groups
+    + case definitions
+    + epiweeks
+
+4.  Analysis by person
+    + number of cases*
+    + cases by sex and age group and combinations thereof
+    + age sex pyramid
+    + case fatality rate, by sex, age group and case definition
+    + attack rate
+    + mortality rate
+    + two*two tables
+
+*You may notice on lines **203-208** that there is R code in white spaces. Here you are able to take information from your data set, by using **backtick r your code backtick** and incorporate it directly in the text part of your output e.g. **backtick r nrow(linelist_cleaned) backtick** will let us know the total number of cases in the dataset.
+
+5. Analysis by time
+    + epicurve by date of onset (using the **incidence** package)
+    + epicurve by date of onset and sex, or case definition or other categorical variable of interest
+
+6. Analysis by place  
+The template guides you through obtaining a basemap for your area of interest, selecting shapefiles for provinces/districts/regions of interest and code is provided to enable you to create:
+    + tables showing attack rate by region/district/village (depending on what is available)
+    + dot maps by case definition
+    + choropleth maps showing attack rate and mortality rate per district
+   
+
+
+
+
+

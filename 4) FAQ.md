@@ -1,0 +1,11 @@
+Here are some commonly asked questions.
+
+## I installed without errors- but cannot see the templates 
+
+You will need to restart your R session. 
+You can do this by clicking on "Session" in the menu up top and then choosing 
+"Restart R". Alternatively, you can use a keyboard shortcut: CTRL+SHIFT+F10
+
+If this does not work, try restarting your computer and opening R-Studio again. 
+
+If this they still do not appear, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35). 
