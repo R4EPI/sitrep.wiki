@@ -27,10 +27,8 @@ If you ever have difficulties understanding how a piece of code is working, an e
 ### Generic packages
 - **knitr** used to create the output document (pdf, doc, html)
 - **dplyr** used to clean and shape the data
+- **epitrix** used for data cleaning and variable standardisation
 - **ggplot2** used to visualise your data using different plotting methods
-
-### Data cleaning packages
-- **can we add something here about epitrix?**
 
 ### More epidemiology-specific packages
 - **sitrep** includes a variety of useful field epidemiology functions
