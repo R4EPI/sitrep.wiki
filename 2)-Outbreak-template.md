@@ -29,6 +29,8 @@ If you ever have difficulties understanding how a piece of code is working, an e
 - **dplyr** used to clean and shape the data
 - **ggplot2** used to visualise your data using different plotting methods
 
+### Data cleaning packages
+- **can we add something here about epitrix?**
 
 ### More epidemiology-specific packages
 - **sitrep** includes a variety of useful field epidemiology functions
