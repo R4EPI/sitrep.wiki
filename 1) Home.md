@@ -20,6 +20,17 @@ This wiki is made up of subpages.
 A list of which can be seen on the right ->
 
 
+## Updating your R version 
+
+Please make sure you have the latest version of R installed. 
+To do this you can use the *installr* package. 
+See [this page](https://www.r-statistics.com/tag/installr/) for details. 
+
+``` r
+install.packages("installr") # install package
+installr::updateR() # updating R.
+# If you wish it to go faster, run: installr::updateR(T)
+```
 
 ## Installing the package 
 
