@@ -1,10 +1,16 @@
-This is a template that can be used to create an automated outbreak situation report.
-All of the R4EPI templates are written in R markdown.
+This is a template that can be used to create an automated outbreak situation report based on the standard MSF-OCA outbreak linelists that are used to collect data during these situations.
 
-- It is organised by time, place and person. 
-- You can type normal text in white spaces and r-code in grey
-    spaces (denoted by three backticks and r) (see [Rmarkdown
-    introduction](https://rmarkdown.rstudio.com/articles_intro.html) and
+All of the R4epis templates are written in R markdown.
+
+Some important points to note about the outbreak templates:
+- The first section addresses some housekeeping rules that should facilitate that R/R studio work fine during this process
+- The second section addresses some common aspects around data cleaning and formatting of your data, to ensure that things are correctly formatted before you start your analysis
+- The third section has the coding to be able to do analysis in terms of time, place and person (organised in this order)
+
+Some important points around the R markdowns:
+- You can type normal text in white spaces
+- You can type R-code in the grey spaces (denoted by three backticks and r) "[e.g.```r]"
+(see [Rmarkdown introduction](https://rmarkdown.rstudio.com/articles_intro.html) and
     [Markdown basics](https://rmarkdown.rstudio.com/authoring_basics.html))
 - Introductions and contents of sections are within square brackets "[...]" and
     can be deleted as appropriate
