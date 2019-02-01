@@ -3,13 +3,15 @@ This is a template that can be used to create an automated outbreak situation re
 All of the R4epis templates are written in R markdown.
 
 Some important points to note about the outbreak templates:
+
 - The first section addresses some housekeeping rules that should facilitate that R/R studio work fine during this process
 - The second section addresses some common aspects around data cleaning and formatting of your data, to ensure that things are correctly formatted before you start your analysis
 - The third section has the coding to be able to do analysis in terms of time, place and person (organised in this order)
 
 Some important points around the R markdowns:
+
 - You can type normal text in white spaces
-- You can type R-code in the grey spaces (denoted by three backticks and r) "[e.g.```r]"
+- You can type R-code in the grey spaces (denoted by three backticks and r) "[e.g.` ```{r} `]"
 (see [Rmarkdown introduction](https://rmarkdown.rstudio.com/articles_intro.html) and
     [Markdown basics](https://rmarkdown.rstudio.com/authoring_basics.html))
 - Introductions and contents of sections are within square brackets "[...]" and
@@ -24,13 +26,16 @@ If you ever have difficulties understanding how a piece of code is working, an e
 
 
 ## Packages used in this template
+
 ### Generic packages
+
 - **knitr** used to create the output document (pdf, doc, html)
 - **dplyr** used to clean and shape the data
 - **epitrix** used for data cleaning and variable standardisation
 - **ggplot2** used to visualise your data using different plotting methods
 
 ### More epidemiology-specific packages
+
 - **sitrep** includes a variety of useful field epidemiology functions
 - **incidence** used for creating epicurves
 - **ISOweek** used for creating epiweeks
@@ -38,7 +43,9 @@ If you ever have difficulties understanding how a piece of code is working, an e
 
 
 ### Mapping packages
+
 There are a number of mapping packages highlighted in this template that you could use
+
 - **ggspatial** used for selecting basemap tiles
 - **sf** used for manipulating spatial objects (e.g. polygons) easily
 
@@ -62,7 +69,7 @@ There are a number of mapping packages highlighted in this template that you cou
     + mortality rate
     + two*two tables
 
-*You may notice on lines **203-208** that there is R code in white spaces. Here you are able to take information from your data set, by using **backtick r your code backtick** and incorporate it directly in the text part of your output e.g. **backtick r nrow(linelist_cleaned) backtick** will let us know the total number of cases in the dataset.
+*You may notice on lines **203-208** that there is R code in white spaces. Here you are able to take information from your data set, by using `` `r your code` `` and incorporate it directly in the text part of your output e.g. `` `r nrow(linelist_cleaned)` `` will let us know the total number of cases in the dataset.
 
 5. Analysis by time
     + epicurve by date of onset (using the **incidence** package)
