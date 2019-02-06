@@ -35,6 +35,9 @@ Your Global Options window should look like this:
 
 ![RStudio global options window showing a setting optimal for reproducibility](https://camo.githubusercontent.com/31b8d1aefe773391abc2cf535520fd649ed1c381/68747470733a2f2f636f6d6d756e6974792e7273747564696f2e636f6d2f75706c6f6164732f64656661756c742f6f7074696d697a65642f31582f626465303437353839393339336336303037313965646434373234393831613665366630373135665f315f353232783530302e6a7067)
 
+
+- ADD A POINT HERE ABOUT 80 CHARS PER LINE AND HOW TO ADD THAT GUIDE LINE ON RSTUDIO
+
 ## Updating your R version 
 
 Please make sure you have the latest version of R installed. 
