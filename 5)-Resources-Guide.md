@@ -27,5 +27,7 @@ remotes::install_github("R4EPI/sitrep", repos = "https://cran.rstudio.com")
 
 Most packages will have windows binaries available for installation. For those that don't, [the RTools suite](https://cran.r-project.org/bin/windows/Rtools/) is a straightforward, easy-to-install (with administrator priviledges) toolset that gives the user the ability to compile and install R packages directly from source on windows machines. 
 
+# Other Sources
 
+### Online manuals
 
