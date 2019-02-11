@@ -76,6 +76,10 @@ you should be able to see all the options of templates that are available. For e
 
 If you are not seeing these, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35). 
 
+## Folder structure 
+
+You will need to save your rmarkdown document (the template) in the 
+same folder as your dataset in order for it to work! 
 
 
 # NICE-TO-HAVE COMPONENTS
