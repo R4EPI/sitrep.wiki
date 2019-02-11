@@ -1,28 +1,18 @@
-Welcome to the epireports wiki!
+This section describes how to get up and running!
 
-# Idea of the package
+# NECESSARY COMPONENTS
 
-The idea of the package is give you standardised data cleaning, analysis and reporting tools to cover common types of outbreaks and population based surveys that would be conducted in an MSF emergency response setting. The templates cover outbreak investigations (acute jaundice syndrome, cholera, measles, meningitis) and three of the MSF ERB pre-approved surveys: mortality, nutrition and vaccination.
+## R
 
-All of the templates are contained within the package as RStudio templates that can easily be used from within RStudio. These templates should demonstrate, ideally using a public dataset, what can be done. The user then changes the  version of the template and modifies it to his/her needs.
+The templates need at least R version 3.3. We recommend [getting R directly from CRAN](https://cran.r-project.org), but [the MRAN version of R](https://mran.microsoft.com/) will work as well.
 
-The templates address all aspects of:
-* data cleaning of outbreak linelists and survey data (household and individual level)
-* analysis of data to report in terms of time/place/person (more for linelist analysis)
-* analysis of survey data (including accounting for survey design)
+> **Caveat for MRAN**: MRAN is a version of R that has modifications that are outside the scope of this project, however, it should be noted that it also locks the version of all packages to a specific date, so care is needed to specify repositories when installing R packages.
 
-The package itself can hold specific functions that are relevant to the reports but do not fit in any other packages that we control. For example:
+## RStudio Desktop
 
-* Code to plot specific age pyramids
-* Sample size calculations
-* Functions to reformat the epitools 2x2 table output
-* ...
+[RStudio](https://www.rstudio.com) is an Integrated Development Environment for R that comes bundled with pandoc for publishing automated reports. Please have [version 1.1.463 or greater installed](https://www.rstudio.com/products/rstudio/download/#download).
 
 
-## Structure of Wiki 
-
-This wiki is made up of subpages. 
-A list of which can be seen on the right ->
 
 ## Configuring RStudio
 
@@ -58,10 +48,15 @@ To install from GitHub you will first need to install the *devtools* package.
 Once installed you can use the *install_github* function to install *sitrep* 
 from the appropriate repo. 
 
-
 ``` r
 # install.packages("devtools")
-devtools::install_github("R4EPI/sitrep")
+```
+
+The necessary R packages for these templates are described in the DESCRIPTION file. To obtain these packages, run the following from within R:
+
+```r
+install.packages("remotes", repos = "https://cran.rstudio.com")
+remotes::install_github("R4EPI/sitrep", repos = "https://cran.rstudio.com")
 ```
 
 If you are getting errors, check the FAQ section of this wiki. 
@@ -80,3 +75,12 @@ To access the templates:
 you should be able to see all the options of templates that are available. For example "Outbreak Report". 
 
 If you are not seeing these, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35). 
+
+
+
+# NICE-TO-HAVE COMPONENTS
+
+### Tools for building packages
+
+Most packages will have windows binaries available for installation. For those that don't, [the RTools suite](https://cran.r-project.org/bin/windows/Rtools/) is a straightforward, easy-to-install (with administrator priviledges) toolset that gives the user the ability to compile and install R packages directly from source on windows machines. 
+
