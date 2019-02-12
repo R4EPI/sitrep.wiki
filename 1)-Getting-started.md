@@ -59,6 +59,8 @@ install.packages("remotes", repos = "https://cran.rstudio.com")
 remotes::install_github("R4EPI/sitrep", repos = "https://cran.rstudio.com")
 ```
 
+If you are asked whether you would like to update packages, please simply press enter to update. 
+
 If you are getting errors, check the FAQ section of this wiki. 
 
 
