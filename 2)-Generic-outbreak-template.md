@@ -17,7 +17,7 @@ Some important points around the R markdowns:
     [Markdown basics](https://rmarkdown.rstudio.com/authoring_basics.html))
 - Introductions and contents of sections are within square brackets "[...]" and
     can be deleted as appropriate
-- Examples of inline code (to automate updating numbers, e.g. line 148), can
+- Examples of inline code (to automate updating numbers, e.g. in the "Person" section of the report), can
     similarly be removed/updated
 - Code itself can be deleted, but as a word of caution: make sure you aren't
     deleting bits where variables are created/manipulated, or at least update
@@ -70,7 +70,7 @@ There are a number of mapping packages highlighted in this template that you cou
     + mortality rate
     + two*two tables
 
-*You may notice on lines **203-208** that there is R code in white spaces. Here you are able to take information from your data set, by using `` `r your code` `` and incorporate it directly in the text part of your output e.g. `` `r nrow(linelist_cleaned)` `` will let us know the total number of cases in the dataset.
+*You may notice in the "Person"section that there is R code in white spaces. Here you are able to take information from your data set, by using `` `r your code` `` and incorporate it directly in the text part of your output e.g. `` `r nrow(linelist_cleaned)` `` will let us know the total number of cases in the dataset.
 
 5. Analysis by time
     + epicurve by date of onset (using the **incidence** package)
