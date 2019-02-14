@@ -34,13 +34,13 @@ If you are using Microsoft's version of R, the packages are all locked to one sp
 To create this file and set your default repository, open R and type:
 
 ```r
-cat("
+cat('
 local({
   r <- getOption("repos")
   r["CRAN"] <- "https://cran.rstudio.com/"
   options(repos = r)
 })
-", file = "~/.Rprofile", append = TRUE)
+', file = "~/.Rprofile", append = TRUE)
 ```
 
 This sets the default repository to be https://cran.rstudio.com so that you will always have the latest version of R packages available.
