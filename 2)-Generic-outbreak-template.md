@@ -52,7 +52,8 @@ There are a number of mapping packages highlighted in this template that you cou
 
 
 ## Overview of actions performed in the template
-1.  Import data and perform an initial cleaning step on variable names using RECON's **epitrix** package
+1.  Import data and perform an initial cleaning step on variable names using RECON's **epitrix** package. 
+To decide which code chunk to use for reading and cleaning data, use the following decision tree. 
 
 2.  Browse your data using functions such as **str** and **summary**
 
