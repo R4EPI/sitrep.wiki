@@ -13,7 +13,6 @@ The templates need at least R version 3.3. We recommend [getting R directly from
 [RStudio](https://www.rstudio.com) is an Integrated Development Environment for R that comes bundled with pandoc for publishing automated reports. Please have [version 1.1.463 or greater installed](https://www.rstudio.com/products/rstudio/download/#download).
 
 
-
 ## Configuring RStudio
 
 It's important to start R every time with a clean working session. To do this, you must ensure that RStudio is set up correctly. Go to <kbd> Options > Global Options </kbd> and do the following:
@@ -28,6 +27,25 @@ Your Global Options window should look like this:
 
 - ADD A POINT HERE ABOUT 80 CHARS PER LINE AND HOW TO ADD THAT GUIDE LINE ON RSTUDIO
 
+## Setting the default R repository
+
+If you are using Microsoft's version of R, the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. To do so, you should specify this in a file called `.Rprofile` that lives in your home directory.
+
+To create this file and set your default repository, open R and type:
+
+```r
+cat("
+local({
+  r <- getOption("repos")
+  r["CRAN"] <- "https://cran.rstudio.com/"
+  options(repos = r)
+})
+", file = "~/.Rprofile", append = TRUE)
+```
+
+This sets the default repository to be https://cran.rstudio.com so that you will always have the latest version of R packages available.
+
+
 ## Updating your R version 
 
 Please make sure you have the latest version of R installed. 
@@ -39,7 +57,7 @@ For MSF Field Epidemiologists, you do not have full access to be able to do this
 ``` r
 install.packages("installr") # install package
 installr::updateR() # updating R.
-# If you wish it to go faster, run: installr::updateR(T)
+# If you wish it to go faster, run: installr::updateR(TRUE)
 ```
 
 ## Installing the package 
