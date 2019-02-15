@@ -40,6 +40,7 @@ local({
   r["CRAN"] <- "https://cran.rstudio.com/"
   options(repos = r)
 })
+
 ', file = "~/.Rprofile", append = TRUE)
 ```
 
