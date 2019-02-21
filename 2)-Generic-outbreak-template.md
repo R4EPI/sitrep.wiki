@@ -55,6 +55,17 @@ There are a number of mapping packages highlighted in this template that you cou
 1.  Import data and perform an initial cleaning step on variable names using RECON's **epitrix** package. 
 To decide which code chunk to use for reading and cleaning data, use the following decision tree. 
 
+ADD AN OVERVIEW OF THE DATA DICTIONARY!
+
+ADD AN EXAMPLE TABLE OF HOW THE POPULATION DATA SHOULD BE FORMATTED IF READ IN FROM EXCEL!
+
+ADD DECISION TREE DIAGRAM FOR CHOOSING WHICH CODECHUNK TO USE BASED ON DATA AVAILABLE (DHIS/nonDHIS etc)
+ALSO MENTION THAT THESE SCRIPTS ARE BUILT TO SERVICE THE DHIS COMPATIBLE DATASETS - SO IF YOU ARE USING
+OTHERS YOU WILL NEED TO GO BACK AND COMMENT OUT THE WHOLE READ-DHIS2 SECTION!
+ADD NOTE ON SUPRESSION OF WARNINGS AND MESSAGES IN CHUNK HEADERS
+
+
+
 2.  Browse your data using functions such as **str** and **summary**
 
 3.  Initial preparation of data for analysis including creating:
