@@ -22,14 +22,18 @@ It's important to start R every time with a clean working session. To do this, y
 
 Your Global Options window should look like this:
 
-![RStudio global options window showing a setting optimal for reproducibility](https://camo.githubusercontent.com/31b8d1aefe773391abc2cf535520fd649ed1c381/68747470733a2f2f636f6d6d756e6974792e7273747564696f2e636f6d2f75706c6f6164732f64656661756c742f6f7074696d697a65642f31582f626465303437353839393339336336303037313965646434373234393831613665366630373135665f315f353232783530302e6a7067)
-
+<img src="https://imgur.com/LXsbqPT.png" width = "60%" align="middle" alt="RStudio global options window showing a setting optimal for reproducibility">
 
 - ADD A POINT HERE ABOUT 80 CHARS PER LINE AND HOW TO ADD THAT GUIDE LINE ON RSTUDIO
 
+When writing RMarkdown and code, it's common to wrap your text at 80 characters. You can add a reference line for this in RStudio:
+
+
+<img src="https://imgur.com/FWJ7lER.png" width = "60%" align="middle" alt="Margin line setting in RStudio global options">
+
 ## Setting the default R repository
 
-If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. To do so, you should specify this in a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\<username>").
+If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. To do so, you should specify this in a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\\\<username>").
 
 To create this file and set your default repository, open R and type:
 
