@@ -8,4 +8,9 @@ You can do this by clicking on "Session" in the menu up top and then choosing
 
 If this does not work, try restarting your computer and opening R-Studio again. 
 
-If this they still do not appear, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35). 
+If this they still do not appear, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35).
+
+## I am not sure what statistical test to use 
+
+Take a look at this table from the UCLA statistics department 
+https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
