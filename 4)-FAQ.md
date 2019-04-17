@@ -14,3 +14,8 @@ If this they still do not appear, then please take a look at this [GitHub post](
 
 Take a look at this table from the UCLA statistics department 
 https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
+
+## I am not sure what plot to use for visualising my data 
+
+Take a look at this book 
+https://serialmentor.com/dataviz/
