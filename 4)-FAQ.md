@@ -19,3 +19,8 @@ https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
 
 Take a look at this book 
 https://serialmentor.com/dataviz/
+
+## Searching for commas is driving me nuts! 
+
+Turn on code diagnostics, it will show up with helpful messages 
+https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics
