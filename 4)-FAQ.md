@@ -1,5 +1,12 @@
 Here are some commonly asked questions.
 
+## I get the error: package is not available for my current R version 
+
+This might be because you have an unstable internet connection. 
+Either try again when there are less people using the internet connection, use a different connection, 
+or contact one of the maintainers for alternative offline options. 
+
+
 ## I installed without errors- but cannot see the templates 
 
 You will need to restart your R session. 
