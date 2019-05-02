@@ -33,3 +33,7 @@ https://www.data-to-viz.com
 
 Turn on code diagnostics, it will show up with helpful messages 
 https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics
+
+
+## Basic introductory course 
+http://swcarpentry.github.io/r-novice-gapminder/
