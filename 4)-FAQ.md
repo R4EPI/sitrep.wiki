@@ -1,5 +1,7 @@
 Here are some commonly asked questions.
 
+# Installation
+
 ## I get the error: package is not available for my current R version 
 
 This might be because you have an unstable internet connection. 
@@ -7,7 +9,7 @@ Either try again when there are less people using the internet connection, use a
 or contact one of the maintainers for alternative offline options. 
 
 
-## I installed without errors- but cannot see the templates 
+## I installed without errors---but cannot see the templates 
 
 You will need to restart your R session. 
 You can do this by clicking on "Session" in the menu up top and then choosing 
@@ -16,6 +18,8 @@ You can do this by clicking on "Session" in the menu up top and then choosing
 If this does not work, try restarting your computer and opening R-Studio again. 
 
 If this they still do not appear, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35).
+
+# General
 
 ## I am not sure what statistical test to use 
 
@@ -34,6 +38,27 @@ https://www.data-to-viz.com
 Turn on code diagnostics, it will show up with helpful messages 
 https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics
 
-
 ## Basic introductory course 
+
 http://swcarpentry.github.io/r-novice-gapminder/
+
+## How do I prevent results from my exploratory analysis from showing up in the word document
+
+You can add `include = FALSE` in the chunk header:
+
+    ```{r, echo = FALSE, include = FALSE, warnings = FALSE, messages = FALSE}
+    
+    # summary code here
+
+    ```
+
+## I have a date column and a time column, how do I combine the two?
+
+You can use [`lubridate::ymd_hm()`](https://lubridate.tidyverse.org/reference/ymd_hms.html) to paste the columns together. For example, here's how you would combine the columns `date_of_x` and `time_of_y` (this assumes that the dates are formatted like yyyy-mm-dd and the times are formatted like hh:mm) in the data frame `my_data`
+
+```r
+library(dplyr)
+library(lubridate)
+my_data %>%
+  mutate(date_time = ymd_hm(paste(date_of_x, time_of_y), tz = "UTC")
+```
