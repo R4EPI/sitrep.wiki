@@ -54,11 +54,22 @@ You can add `include = FALSE` in the chunk header:
 
 ## I have a date column and a time column, how do I combine the two?
 
-You can use [`lubridate::ymd_hm()`](https://lubridate.tidyverse.org/reference/ymd_hms.html) to paste the columns together. For example, here's how you would combine the columns `date_of_x` and `time_of_y` (this assumes that the dates are formatted like yyyy-mm-dd and the times are formatted like hh:mm) in the data frame `my_data`
+You can use `paste()` to combine the columns and [`lubridate::ymd_hm()`](https://lubridate.tidyverse.org/reference/ymd_hms.html) to convert them into a datetime. For example, here's how you would combine the columns `date_of_x` and `time_of_y` (this assumes that the dates are formatted like yyyy-mm-dd and the times are formatted like hh:mm) in the data frame `my_data`
 
 ```r
 library(dplyr)
 library(lubridate)
 my_data %>%
   mutate(date_time = ymd_hm(paste(date_of_x, time_of_y), tz = "UTC")
+```
+
+## My summary table is wrong. There are missing values where there should be none.
+
+This may be because you need to specify `na.rm = TRUE`, which indicates that missing values should be discarded before calculation:
+
+```r
+sum(c(1:10, NA))
+## [1] NA
+sum(c(1:10, NA), na.rm = TRUE)
+## [1] 55
 ```
