@@ -38,14 +38,19 @@ If you are using Microsoft's version of R (MRAN), the packages are all locked to
 To create this file and set your default repository, open R and type:
 
 ```r
-cat('
+# install.packages("usethis", repos = "https://cran.rstudio.com/")
+library("usethis")
+edit_r_profile()
+```
+
+An editor window will open up and instructions will be printed to your R console. Paste the following code in the editor, save it, and restart your R session:
+
+```r
 local({
   r <- getOption("repos")
   r["CRAN"] <- "https://cran.rstudio.com/"
   options(repos = r)
 })
-
-', file = "~/.Rprofile", append = TRUE)
 ```
 
 This sets the default repository to be https://cran.rstudio.com so that you will always have the latest version of R packages available.
