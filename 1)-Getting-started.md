@@ -77,7 +77,7 @@ Once installed you can use the *install_github* function to install *sitrep*
 from the appropriate repo. 
 
 ``` r
-# install.packages("devtools")
+# install.packages("remotes")
 ```
 
 The necessary R packages for these templates are described in the DESCRIPTION file. To obtain these packages, run the following from within R:
