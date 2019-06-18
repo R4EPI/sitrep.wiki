@@ -8,6 +8,8 @@ The templates need at least R version 3.3. We recommend [getting R directly from
 
 > **Caveat for MRAN**: MRAN is a version of R that has modifications that are outside the scope of this project, however, it should be noted that it also locks the version of all packages to a specific date, so care is needed to specify repositories when installing R packages.
 
+If you are unsure whether you have MRAN or CRAN R installed then see the [FAQ](https://github.com/R4EPI/sitrep/wiki/4)-FAQ#i-am-unsure-if-i-have-the-mran-or-cran-version-of-r-installed) 
+
 ## RStudio Desktop
 
 [RStudio](https://www.rstudio.com) is an Integrated Development Environment for R that comes bundled with pandoc for publishing automated reports. Please have [version 1.1.463 or greater installed](https://www.rstudio.com/products/rstudio/download/#download).
@@ -31,7 +33,10 @@ When writing RMarkdown and code, it's common to wrap your text at 80 characters.
 
 ## Setting the default R repository
 
-If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. The following code will update a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\\\<username>").
+If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). 
+If you are unsure whether you have MRAN or CRAN R installed then see the [FAQ](https://github.com/R4EPI/sitrep/wiki/4)-FAQ#i-am-unsure-if-i-have-the-mran-or-cran-version-of-r-installed). 
+
+To install packages that were either created or updated after this date, you should use the RStudio cloud repository. The following code will update a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\\\<username>").
 
 To create this file and set your default repository, open R and type:
 
