@@ -19,6 +19,13 @@ If this does not work, try restarting your computer and opening R-Studio again.
 
 If this they still do not appear, then please take a look at this [GitHub post](https://github.com/R4EPI/sitrep/issues/35).
 
+## I am unsure if I have the MRAN or CRAN version of R installed. 
+
+If you click tools > global options... Then under the general tab you can see the R version. 
+If you click on change... then the different versions will pop up. 
+MRAN will be in a microsoft folder whereas CRAN will be in an R folder. 
+See this [picture](https://revolution-computing.typepad.com/.a/6a010534b1db25970b01bb08b57b47970d-pi) for an example. 
+
 # General
 
 ## I am not sure what statistical test to use 
