@@ -31,7 +31,7 @@ When writing RMarkdown and code, it's common to wrap your text at 80 characters.
 
 ## Setting the default R repository
 
-If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. To do so, you should specify this in a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\\\<username>").
+If you are using Microsoft's version of R (MRAN), the packages are all locked to one specific date (as of this writing, it's 2018-08-07). To install packages that were either created or updated after this date, you should use the RStudio cloud repository. The following code will update a file called `.Rprofile` that lives in your home directory (on Windows, this directory is usually "C:\Users\\\<username>").
 
 To create this file and set your default repository, open R and type:
 
@@ -60,7 +60,7 @@ Please make sure you have the latest version of R installed.
 To do this you can use the *installr* package. 
 See [this page](https://www.r-statistics.com/tag/installr/) for details. 
 
-For MSF Field Epidemiologists, you do not have full access to be able to do this on your field laptops. Please liaise with someone in your headquarters to ask what the best way is to do this.
+For MSF Field Epidemiologists, you do not have full admin rights to be able to do this on your field laptops. Please liaise with someone in your headquarters to ask what the best way is to do this.
 
 ``` r
 install.packages("installr") # install package
@@ -70,7 +70,7 @@ installr::updateR() # updating R.
 
 ## Installing the package 
 
-To install from GitHub you will first need to install the *devtools* package. 
+To install from GitHub you will first need to install the *remotes* package. 
 Once installed you can use the *install_github* function to install *sitrep* 
 from the appropriate repo. 
 
