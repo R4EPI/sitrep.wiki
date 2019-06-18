@@ -24,8 +24,6 @@ Your Global Options window should look like this:
 
 <img src="https://imgur.com/LXsbqPT.png" width = "60%" align="middle" alt="RStudio global options window showing a setting optimal for reproducibility">
 
-- ADD A POINT HERE ABOUT 80 CHARS PER LINE AND HOW TO ADD THAT GUIDE LINE ON RSTUDIO
-
 When writing RMarkdown and code, it's common to wrap your text at 80 characters. You can add a reference line for this in RStudio:
 
 
