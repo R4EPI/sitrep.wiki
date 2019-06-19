@@ -100,7 +100,10 @@ If you are getting errors, check the FAQ section of this wiki.
 Once the packages have been installed you can use the R-markdown templates
 provided to create automated reports. 
 
+![Example of how to open and save the cholera template](https://imgur.com/0n4wigA.gif)
+
 To access the templates:
+
 * Go into Rstudio
 * Under the 'File' button (top left of your screen), click on the "+" 
 * Then click on "R markdown...", 
