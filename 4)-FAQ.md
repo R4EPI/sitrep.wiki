@@ -40,6 +40,12 @@ https://serialmentor.com/dataviz/
 
 https://www.data-to-viz.com
 
+
+## Need some more background info on survey methods 
+
+LSHTM epidemiology in crises material: http://conflict.lshtm.ac.uk/page_02.htm
+WHO nutritional survey standards: https://www.who.int/nutrition/publications/anthropometry-data-quality-report/en/
+
 ## Searching for commas is driving me nuts! 
 
 Turn on code diagnostics, it will show up with helpful messages 
@@ -58,6 +64,8 @@ You can add `include = FALSE` in the chunk header:
     # summary code here
 
     ```
+
+# Analysis 
 
 ## I have a date column and a time column, how do I combine the two?
 
