@@ -26,46 +26,12 @@ If you click on change... then the different versions will pop up.
 MRAN will be in a microsoft folder whereas CRAN will be in an R folder. 
 See this [picture](https://revolution-computing.typepad.com/.a/6a010534b1db25970b01bb08b57b47970d-pi) for an example. 
 
-# General
 
-## I am not sure what statistical test to use 
-
-Take a look at this table from the UCLA statistics department 
-https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
-
-## I am not sure what plot to use for visualising my data 
-
-Take a look at this book 
-https://serialmentor.com/dataviz/
-
-https://www.data-to-viz.com
-
-
-## Need some more background info on survey methods 
-
-LSHTM epidemiology in crises material: http://conflict.lshtm.ac.uk/page_02.htm
-WHO nutritional survey standards: https://www.who.int/nutrition/publications/anthropometry-data-quality-report/en/
-
-## Searching for commas is driving me nuts! 
-
-Turn on code diagnostics, it will show up with helpful messages 
-https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics
+# Data analysis / Coding 
 
 ## Basic introductory course 
 
 http://swcarpentry.github.io/r-novice-gapminder/
-
-## How do I prevent results from my exploratory analysis from showing up in the word document
-
-You can add `include = FALSE` in the chunk header:
-
-    ```{r, echo = FALSE, include = FALSE, warnings = FALSE, messages = FALSE}
-    
-    # summary code here
-
-    ```
-
-# Analysis 
 
 ## I have a date column and a time column, how do I combine the two?
 
@@ -88,3 +54,41 @@ sum(c(1:10, NA))
 sum(c(1:10, NA), na.rm = TRUE)
 ## [1] 55
 ```
+
+## How do I prevent results from my exploratory analysis from showing up in the word document
+
+You can add `include = FALSE` in the chunk header:
+
+    ```{r, echo = FALSE, include = FALSE, warnings = FALSE, messages = FALSE}
+    
+    # summary code here
+
+    ```
+## Searching for commas is driving me nuts! 
+
+Turn on code diagnostics, it will show up with helpful messages 
+https://support.rstudio.com/hc/en-us/articles/205753617-Code-Diagnostics
+
+# General statistical methodologies
+
+## I am not sure what statistical test to use 
+
+Take a look at this table from the UCLA statistics department 
+https://stats.idre.ucla.edu/other/mult-pkg/whatstat/
+
+## I am not sure what plot to use for visualising my data 
+
+Take a look at this book 
+https://serialmentor.com/dataviz/
+
+https://www.data-to-viz.com
+
+
+## Need some more background info on survey methods 
+
+LSHTM epidemiology in crises material: http://conflict.lshtm.ac.uk/page_02.htm
+WHO nutritional survey standards: https://www.who.int/nutrition/publications/anthropometry-data-quality-report/en/
+
+
+
+
