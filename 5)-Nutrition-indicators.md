@@ -1,7 +1,7 @@
 The `anthro` package can be used to compute many values relevant to the nutrition survey.
 
 ```R
-remotes::install_github("dirkschumacher/anthro")
+install.packages("anthro", repos = "https://cloud.r-project.org")
 
 # this produces a stratified analysis and includes many indicators that can be used directly in the report
 # the meaning of the columns is described here: ?anthro_prevalence
