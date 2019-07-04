@@ -80,20 +80,18 @@ Once installed you can use the *install_github* function to install *sitrep*
 from the appropriate repo. 
 
 ``` r
-# install.packages("remotes")
+# install.packages("remotes", repos = "https://cran.rstudio.com")
 ```
 
 The necessary R packages for these templates are described in the DESCRIPTION file. To obtain these packages, run the following from within R:
 
 ```r
-install.packages("remotes", repos = "https://cran.rstudio.com")
-remotes::install_github("R4EPI/sitrep", repos = "https://cran.rstudio.com")
+remotes::install_github("R4EPI/sitrep", repos = "https://cran.rstudio.com", update = "never")
 ```
 
-If you are asked whether you would like to update packages, please simply press enter to update. 
+To explain a bit: this will install the sitrep package and also install any dependent packages that are not currently installed on your machine. It will not, however, update any of your current packages. If you want it to update packages, then you should change the argument above to `update = "ask"`.
 
 If you are getting errors, check the FAQ section of this wiki. 
-
 
 ## Opening up templates 
 
